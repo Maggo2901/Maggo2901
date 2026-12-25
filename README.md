@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="assets/maggo-banner.svg" alt="Maggo – geometrisches M vor einem blauen Schaltkreis-Muster" width="900">
+  <img src="assets/maggo-blue-banner.svg" alt="Maggo – geometrisches M vor einem blauen Schaltkreis-Muster" width="900">
   <h1>Hi, ich bin Maggo 👋</h1>
   <p><strong>Ich baue Software für mein digitales Zuhause.</strong></p>
   <p>Self-Hosting · Apps · Automatisierung · Homelab</p>
   <p>
-    <img src="assets/focus.svg" alt="Fokus Self-Hosting">
+    <img src="assets/focus-blue.svg" alt="Fokus Self-Hosting">
   </p>
   <p><a href="#was-ich-baue">Was ich baue</a> · <a href="#wie-ich-arbeite">Wie ich arbeite</a> · <a href="https://github.com/Maggo2901?tab=repositories">Repositories</a></p>
 </div>
@@ -25,6 +25,6 @@
 - Änderungen nachvollziehbar halten und praktische Abläufe testen.
 
 <div align="center">
-  <img src="assets/maggo-mark.svg" alt="Maggo Bildmarke" width="72">
+  <img src="assets/maggo-blue-mark.svg" alt="Maggo Bildmarke" width="72">
   <p><sub>Maggo · Build · Run · Refine</sub></p>
 </div>
