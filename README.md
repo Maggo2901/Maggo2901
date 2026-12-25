@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/maggo-banner.svg" alt="Maggo – geometrisches M vor einem violetten Schaltkreis-Muster" width="900">
+  <img src="assets/maggo-banner.svg" alt="Maggo – geometrisches M vor einem blauen Schaltkreis-Muster" width="900">
   <h1>Hi, ich bin Maggo 👋</h1>
   <p><strong>Ich baue Software für mein digitales Zuhause.</strong></p>
   <p>Self-Hosting · Apps · Automatisierung · Homelab</p>
