@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="24" viewBox="0 0 238 24" role="img" aria-label="Fokus: Self-Hosting und lokale Entwicklung">
+  <rect width="238" height="24" rx="5" fill="#29203e"/>
+  <path d="M0 5a5 5 0 0 1 5-5h71v24H5a5 5 0 0 1-5-5Z" fill="#7047bd"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">
+    <text x="38" y="16">Fokus</text><text x="157" y="16">Self-Hosting · Lokal</text>
+  </g>
+</svg>

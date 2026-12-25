@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" role="img" aria-label="Maggo – Build, Run, Refine">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#191523"/><stop offset=".55" stop-color="#29203e"/><stop offset="1" stop-color="#111420"/></linearGradient>
+    <linearGradient id="m" x2="1" y2="1"><stop stop-color="#e1cbff"/><stop offset=".48" stop-color="#a778fa"/><stop offset="1" stop-color="#7047bd"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#b79be5" stroke-opacity=".11"/></pattern>
+  </defs>
+  <rect width="900" height="280" rx="18" fill="url(#bg)"/>
+  <rect width="900" height="280" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke="#a778fa" stroke-opacity=".26" stroke-width="2">
+    <path d="M0 64h65l39 39h54M0 90h54l40 40h58M0 205h68l37-37h48M900 53h-96l-48 48h-54M900 78h-75l-49 49h-49M900 220h-94l-39-39h-63M900 245h-109l-42-42h-46"/>
+    <circle cx="158" cy="103" r="4"/><circle cx="702" cy="101" r="4"/><circle cx="704" cy="181" r="4"/>
+  </g>
+  <g transform="translate(116 38) scale(.8)">
+    <path d="M128 22 219 74v108l-91 52-91-52V74Z" fill="#21182f" stroke="#9167d5" stroke-width="4"/>
+    <path d="M65 174V82h23l40 49 40-49h23v92h-25v-51l-38 45-38-45v51Z" fill="url(#m)"/>
+    <path d="m95 183 33 19 33-19" fill="none" stroke="#e9a76b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="335" y="130" font-size="70" font-weight="700" letter-spacing="3" fill="#f5efff">MAGGO</text>
+    <path d="M337 149h85" stroke="#e9a76b" stroke-width="4" stroke-linecap="round"/>
+    <text x="337" y="183" font-size="19" letter-spacing="4" font-weight="600" fill="#cbb2fa">BUILD · RUN · REFINE</text>
+    <text x="337" y="212" font-size="15" fill="#d5cce4">Software · Self-Hosting · Homelab</text>
+  </g>
+</svg>
